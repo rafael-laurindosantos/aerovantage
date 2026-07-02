@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  
+  --color-primary: #001F3F; /* Deep Navy Base */
+  --color-accent-gold: #D4AF37; /* Champagne Gold */
+  --color-accent-silver: #E5E4E2; /* Polished Silver */
+  --color-background: #000B18; /* Darker background for luxury feel */
+  --color-surface: #001F3F;
+  --color-surface-bright: #002d5c;
+  --color-surface-container: #00162d;
+  --color-outline: #4A5568;
+  --color-on-surface: #F8F9FA;
+  --color-on-surface-variant: #CBD5E0;
+}
+
+@layer utilities {
+  .glass-panel {
+    background: rgba(0, 31, 63, 0.65);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(212, 175, 55, 0.15);
+  }
+  
+  .glass-panel-heavy {
+    background: rgba(0, 11, 24, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(212, 175, 55, 0.25);
+  }
+
+  .text-glow {
+    text-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+  }
+
+  .text-glow-blue {
+    text-shadow: 0 0 20px rgba(0, 112, 235, 0.6);
+  }
+
+  .gold-gradient {
+    background: linear-gradient(135deg, #D4AF37 0%, #F1D18A 50%, #D4AF37 100%);
+  }
+
+  .gold-gradient-text {
+    background: linear-gradient(135deg, #D4AF37 0%, #F1D18A 50%, #D4AF37 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .hero-gradient {
+    background: linear-gradient(to right, rgba(0, 11, 24, 0.95) 0%, rgba(0, 11, 24, 0.7) 40%, transparent 100%);
+  }
+
+  .radar-sweep {
+    animation: sweep 4s linear infinite;
+  }
+
+  .radar-ping {
+    animation: ping-custom 2.5s cubic-bezier(0, 0, 0.2, 1) infinite;
+  }
+}
+
+@keyframes sweep {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ping-custom {
+  0% {
+    transform: scale(0.5);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(3.5);
+    opacity: 0;
+  }
+}
+
+/* Custom Scrollbar for premium dark feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000B18;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #001F3F;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+

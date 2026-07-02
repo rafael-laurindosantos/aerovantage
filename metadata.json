@@ -1,0 +1,6 @@
+{
+  "name": "Aerovantage",
+  "description": "The premier high-fidelity collective for aviation enthusiasts, elite pilots, and photographers. Explore aircraft specs, real-time interactive telemetry tracking, aircraft sightings gallery, and upcoming airshows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
